@@ -166,3 +166,44 @@ body:has(#root .dark) .sgPromptActions .primary {background:#fafafa;color:#22222
 #root .app .tableSortBtn {background:transparent!important;border-color:transparent!important}
 #root .app .tableSortBtn:hover {background:var(--line)!important}
 #root .app .salesPager button.active {background:var(--ink)!important;color:var(--paper)!important;box-shadow:none}
+
+/* Blue accents stay separate from financial and warning indicators. */
+#root :is(.app,.loginPage) {
+  --accent:#235cab;
+  --accent-soft:#edf4ff;
+  --accent-fill:#225ab0;
+  --accent-hover:#184889;
+  accent-color:var(--accent);
+}
+#root :is(.app,.loginPage).dark {
+  --accent:#8cbcff;
+  --accent-soft:#1c2e48;
+  --accent-fill:#285fae;
+  --accent-hover:#326bc0;
+}
+#root .app .launcherApp .launcherIcon,
+#root .app .workspaceHome svg,
+#root .app .salesMonthMetricPrimary strong {color:var(--accent)!important}
+#root .app .launcherApp:hover,
+#root .app .launcherSearch:focus-within,
+#root .loginPage .loginInputWrapClean:focus-within {
+  border-color:var(--accent)!important;
+  outline-color:var(--accent)!important;
+}
+#root .app :is(.subTab.active,.documentsBreadcrumb button.active,.salesPager button.active) {
+  background:var(--accent-soft)!important;
+  border-color:var(--accent)!important;
+  color:var(--accent)!important;
+}
+#root .app .workspaceBrandMark,
+#root .loginPage :is(.loginCardIcon,.loginSubmit),
+#root .app button.primary:not(:disabled,.danger,.dangerBtn,.dangerAction,.warningBtn) {
+  background:var(--accent-fill)!important;
+  border-color:var(--accent-fill)!important;
+  color:white!important;
+}
+#root .app button.primary:not(:disabled,.danger,.dangerBtn,.dangerAction,.warningBtn):hover {
+  background:var(--accent-hover)!important;
+}
+#root :is(button,a,input,select,textarea):focus-visible {outline-color:var(--accent)!important}
+#root .app .subTab.active svg {color:var(--accent)!important}
