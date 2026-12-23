@@ -1,0 +1,107 @@
+/* Shared surfaces and keyboard feedback */
+:root {
+  --ds-bg:#f6f6f5;
+  --ds-text:#202021;
+  --ds-muted:#626265;
+  --ds-blue:#29292b;
+  --ds-blue-strong:#141415;
+  --ds-indigo:#343437;
+  --ds-blue-soft:#ededee;
+  --ds-shadow-sm:0 1px 3px #00000008;
+  --ds-shadow-md:0 4px 16px #0000000a;
+  --ds-shadow-blue:none;
+}
+#root :is(.loginPage,.app) {
+  --paper:#fff;
+  --canvas:#f6f6f5;
+  --ink:#222224;
+  --line:#dededf;
+  --secondary:#606064;
+}
+#root :is(.loginPage,.app).dark {
+  --paper:#222224;
+  --canvas:#171718;
+  --ink:#fafafa;
+  --line:#414144;
+  --secondary:#bbbbbf;
+}
+#root :is(button,a,input,select,textarea):focus-visible {
+  outline:2px solid currentColor!important;
+  outline-offset:3px;
+}
+#root .app :is(.panel,.topbar,.tableWrap) {box-shadow:none!important}
+#root .app button.primary {box-shadow:none!important}
+#root .app .launcherApp {
+  background:var(--paper)!important;
+  color:var(--ink)!important;
+  border:1px solid var(--line)!important;
+  border-radius:10px!important;
+  box-shadow:none!important;
+  padding:16px 6px;
+}
+#root .app .launcherApp:hover {
+  border-color:var(--secondary)!important;
+  transform:none!important;
+}
+#root .app .launcherApp .launcherIcon {
+  color:var(--ink)!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  width:46px;height:46px;
+}
+#root .launcherIcon>svg {width:30px;height:30px;stroke-width:1.6}
+#root .launcherApp strong {font-size:13px;font-weight:600}
+
+/* Sign in */
+#root .loginPage.loginPagePremium {
+  display:flex!important;align-items:center;justify-content:center;
+  min-height:100dvh;height:auto;padding:76px 16px 40px;
+  background:var(--canvas)!important;color:var(--ink);
+}
+#root .loginPage :is(.loginInfo,.loginVisual,.loginSecure),
+#root .loginPage::before,#root .loginPage::after,
+#root .loginCard::before,#root .loginCard::after {display:none!important}
+#root .loginPage .loginCard.loginCardPremium {
+  position:relative;inset:auto;margin:0;width:min(100%,410px);max-width:100%;
+  padding:clamp(22px,5vw,36px);background:var(--paper)!important;
+  border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 3px 12px #00000005!important;transform:none!important;
+}
+#root .loginPage .loginCard h2 {
+  font-size:25px;font-weight:650;letter-spacing:-.04em;color:var(--ink)!important;
+}
+#root .loginPage :is(.loginCardIcon,.loginSubmit) {
+  background:var(--ink)!important;color:var(--paper)!important;
+  border:none!important;border-radius:8px!important;box-shadow:none!important;
+}
+#root .loginPage .loginCardIcon {width:48px;height:48px}
+#root .loginPage .loginCardIcon svg {width:26px;color:inherit!important}
+#root .loginPage .loginSubmit:hover {opacity:.86}
+#root .loginPage .loginInputWrapClean {
+  background:var(--paper)!important;border:1px solid var(--line)!important;
+  border-radius:8px!important;box-shadow:none!important;
+}
+#root .loginPage .loginInputWrapClean:focus-within {border-color:var(--ink)!important}
+#root .loginPage .loginInputWrapClean input {outline:none!important;color:var(--ink)!important}
+#root .loginPage :is(.loginForgot,.loginField>span,.loginRemember) {color:var(--ink)!important}
+#root .loginPage :is(.loginThemeToggle,.loginInputIcon,.loginPasswordToggle) {
+  background:var(--paper)!important;color:var(--secondary)!important;box-shadow:none!important;
+}
+#root .app :is(.workspaceBrandMark,.workspaceAccountAvatar) {
+  background:#29292b!important;color:white!important;box-shadow:none!important;
+}
+#root .app .workspaceBrandMark {border-radius:10px;width:40px;height:40px}
+#root .launcherWorkspace,#root .launcherWorkspace :is(.main,.appLauncher) {
+  background:var(--canvas)!important;box-shadow:none!important;border:0!important;
+}
+#root .app :is(.launcherSearch,.workspaceHeader,.workspaceAccountButton) {
+  box-shadow:none!important;border-color:var(--line)!important;
+}
+#root .app .launcherApp::before,#root .app .launcherIcon::before {display:none!important}
+#root .app .launcherIcon svg {filter:none!important}
+#root .app .launcherDescription {color:var(--secondary);font-size:12px}
+@media(min-width:900px){
+  #root .app .launcherApp {min-height:136px;height:auto;justify-content:center}
+  #root .app .launcherApp strong {font-size:15px}
+}
