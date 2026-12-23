@@ -330,7 +330,7 @@ export function DeliveryManagement({canEdit,canOperate,initialView='montagem'}:{
   function draw(e:React.PointerEvent<HTMLCanvasElement>){
     if(!drawing.current)return
     const p=canvasPoint(e),ctx=e.currentTarget.getContext('2d');if(!ctx)return
-    ctx.lineWidth=2.2;ctx.lineCap='round';ctx.strokeStyle='#0f172a';ctx.lineTo(p.x,p.y);ctx.stroke()
+    ctx.lineWidth=2.2;ctx.lineCap='round';ctx.strokeStyle='#202021';ctx.lineTo(p.x,p.y);ctx.stroke()
   }
   function endDraw(){drawing.current=false}
   function clearSignature(){

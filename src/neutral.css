@@ -105,3 +105,64 @@
   #root .app .launcherApp {min-height:136px;height:auto;justify-content:center}
   #root .app .launcherApp strong {font-size:15px}
 }
+
+/* Values and status labels need independent foreground colors in each mode. */
+#root .app {
+  --gain:#285f50;
+  --loss:#873638;
+  --caution:#78551d;
+  --notice-bg:#fff5f5;
+  --chart-tone-0:#272729;
+  --chart-tone-1:#a1a1a4;
+  --chart-tone-2:#555558;
+  --chart-tone-3:#ccccce;
+  --chart-tone-4:#78787b;
+}
+#root .app.dark {
+  --gain:#a1d8c2;
+  --loss:#f0b5b7;
+  --caution:#e5c887;
+  --notice-bg:#382526;
+  --chart-tone-0:#ededee;
+  --chart-tone-1:#737377;
+  --chart-tone-2:#bababe;
+  --chart-tone-3:#505054;
+  --chart-tone-4:#939396;
+}
+#root .app :is(.dashboardKpiText em,.dashboardResourceCard em,.dashboardChartHead p,
+  .dashboardIntroEyebrow,.authorizationEyebrow,.deliveryWorkspaceHead span,.logOpsHead>div>span) {color:var(--secondary)!important}
+#root .app :is(.salesMonthMetricPrimary strong,.tableSortBtn,.documentsBreadcrumb button.active) {
+  color:var(--ink)!important;
+}
+#root .app .documentsBreadcrumb button.active {background:var(--line)!important}
+#root .app :is(.semanticWarning strong,.salesPaymentStatus-parcial) {color:var(--caution)!important}
+#root .app :is(.financeProjectionValues span:first-child,.positiveText) {color:var(--gain)!important}
+#root .app :is(.financeProjectionValues span:nth-child(2),.negativeText,
+  .authorizationSummaryCard:is(.critical,.rejected) strong,.salesPaymentStatus-nao-pago) {
+  color:var(--loss)!important;
+}
+#root .app .subTab.active {background:var(--ink)!important;color:var(--paper)!important}
+#root .app .bankRecon .bankJournalCard {border-left-color:var(--line)}
+#root .app .workspaceBar {box-shadow:none;background:var(--paper);color:var(--ink);border-bottom:1px solid var(--line)}
+#root .app.light .workspaceBar :is(.workspaceBrandText strong,.workspaceAccount span:not(.workspaceAccountAvatar),.workspaceHome) {color:var(--ink)}
+#root .app.light .workspaceBar :is(.workspaceBrandText small,.workspaceAccount small) {color:var(--secondary)}
+
+/* Dialogs are mounted on body outside the React theme container. */
+body:has(#root .dark) .sgPromptOverlay {
+  --ds-surface:#222224;
+  --ds-bg:#171718;
+  --ds-border:#505053;
+  --ds-text:#fafafa;
+  --ds-muted:#c2c2c5;
+  --ds-blue:#b9b9be;
+}
+body:has(#root .dark) .sgPromptActions .ghost {background:#29292b;color:#fafafa;border-color:#58585b}
+body:has(#root .dark) .sgPromptActions .primary {background:#fafafa;color:#222224}
+.sgPromptDialog input.sgPromptInput {min-height:44px}
+#root .app .workspaceBar :is(.workspaceHome,.workspaceIcon) {
+  background:var(--paper);color:var(--ink);border-color:var(--line)!important;
+}
+#root .app .workspaceBar :is(.workspaceHome,.workspaceIcon):hover {background:var(--line)}
+#root .app .tableSortBtn {background:transparent!important;border-color:transparent!important}
+#root .app .tableSortBtn:hover {background:var(--line)!important}
+#root .app .salesPager button.active {background:var(--ink)!important;color:var(--paper)!important;box-shadow:none}

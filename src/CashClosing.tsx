@@ -96,7 +96,7 @@ export function CashClosing({canEdit,isAdmin,company}:{canEdit:boolean;isAdmin:b
         id:row.diario_id,
         name:row.diario_nome,
         value:Math.max(0,Number(row.saldo_esperado)||0),
-        color:`hsl(${(index*57+212)%360} 72% 58%)`
+        color:`var(--chart-tone-${index%5})`
       }))
       .filter(row=>row.value>0)
     const total=rows.reduce((sum,row)=>sum+row.value,0)
@@ -111,7 +111,7 @@ export function CashClosing({canEdit,isAdmin,company}:{canEdit:boolean;isAdmin:b
   },[summary])
   const chartGradient=chartRows.slices.length
     ? `conic-gradient(${chartRows.slices.map(row=>`${row.color} ${row.start}deg ${row.end}deg`).join(',')})`
-    : 'conic-gradient(#334155 0deg 360deg)'
+    : 'conic-gradient(var(--line) 0deg 360deg)'
 
   async function closeDay(){
     if(!canEdit||busy)return

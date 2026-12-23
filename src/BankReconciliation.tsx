@@ -647,7 +647,7 @@ export function BankReconciliation({titles,canEdit,canClosePeriods=false,onChang
           {title&&onOpenTitle?<button type="button" className="financeOriginLink" onClick={()=>onOpenTitle(title.id,tx.id)}>{title.descricao} ↗</button>:<span>{title?.descricao||'Fatura indisponível'}</span>}
           <span className="bankLinkedAmount" style={{whiteSpace:'normal'}}>
             <span>{money(Number(link.valor))} aplicado</span>
-            {title&&remaining!==null&&<small style={{display:'block',fontSize:10,color:title.status==='cancelado'?'var(--bank-muted)':remaining>0?'#d99a20':'#10b981'}}>
+            {title&&remaining!==null&&<small style={{display:'block',fontSize:10,color:title.status==='cancelado'?'var(--bank-muted)':remaining>0?'var(--caution)':'var(--gain)'}}>
               {title.status==='cancelado'?'Cancelada':remaining===0?'Paga integralmente':Number(title.valor_pago)>0?'Paga parcialmente':'Pendente'}
               {title.status!=='cancelado'&&remaining>0&&<> · Falta {money(remaining)}</>}
             </small>}
