@@ -207,3 +207,43 @@ body:has(#root .dark) .sgPromptActions .primary {background:#fafafa;color:#22222
 }
 #root :is(button,a,input,select,textarea):focus-visible {outline-color:var(--accent)!important}
 #root .app .subTab.active svg {color:var(--accent)!important}
+
+/* Softer light surfaces. Keep the gradient behind content for even text contrast. */
+#root .app.light,
+#root .loginPage:not(.dark) {
+  --canvas:#d9e0e9;
+  --paper:#e9eef4;
+  --line:#c1ccd9;
+  --secondary:#505d6d;
+  --ds-bg:var(--canvas);
+  --ds-surface:var(--paper);
+  --ds-surface-soft:#e1e7ef;
+  --ds-border:var(--line);
+  --ds-muted:var(--secondary);
+  --accent-soft:#d6e5fa;
+  background:linear-gradient(135deg,#cbd7e6 0%,#dfe4ea 53%,#cdd8e4 100%)!important;
+}
+#root .app.light .main,
+#root .app.light .appLauncher {background:transparent!important}
+#root .app.light .workspaceBar {
+  background:linear-gradient(105deg,#dde6f1,#e6eaf0)!important;
+}
+#root .app.light :is(.panel,.card,.dashboardKpi,.dashboardResourceCard,
+  .deliveryWorkspaceCard,.salesMonthMetric,.financeReportBar,.subTabs,
+  .tableWrap,.authorizationSummaryCard,.launcherSearch,.tableSearch,.salesSearchBox) {
+  background-color:var(--paper)!important;
+}
+#root .app.light :is(.launcherApp,.dashboardKpi,.dashboardResourceCard,.deliveryWorkspaceCard):hover {
+  background:var(--accent-soft)!important;
+}
+#root .app.light :is(.subTab:not(.active),.ghost,.salesFilterButton,
+  input:not([type=checkbox],[type=radio],[type=range],[type=color],[type=file]),select,textarea) {
+  background-color:#edf1f6;
+}
+#root .app.light .launcherSearch input {background:transparent!important}
+#root .app.light .tableWrap thead th {background-color:#d4deea!important}
+body:has(#root .app.light) .sgPromptOverlay {
+  --ds-surface:#e9eef4;
+  --ds-bg:#dfe6ee;
+  --ds-border:#bcc8d6;
+}

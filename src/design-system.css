@@ -393,11 +393,11 @@ textarea::placeholder{
 /* strong zebra difference requested by user */
 .app:not(.dark) .tableWrap tbody:not(:has(> .manageRow))>tr:not(.manageRow):not(.emptyTableRow):nth-child(odd)>td,
 .app:not(.dark) .tableWrap tbody:has(> .manageRow)>tr:not(.manageRow):not(.emptyTableRow):nth-child(4n+1)>td{
-  background:#ffffff!important;
+  background:var(--paper,#e9eef4)!important;
 }
 .app:not(.dark) .tableWrap tbody:not(:has(> .manageRow))>tr:not(.manageRow):not(.emptyTableRow):nth-child(even)>td,
 .app:not(.dark) .tableWrap tbody:has(> .manageRow)>tr:not(.manageRow):not(.emptyTableRow):nth-child(4n+3)>td{
-  background:#ededee!important;
+  background:#dbe3ed!important;
 }
 .tableWrap tbody tr:not(.manageRow):not(.emptyTableRow):hover td{
   background:#e9e9ea!important;
@@ -532,10 +532,10 @@ textarea::placeholder{
   border-color:#c1c1c2!important;
 }
 .app:not(.dark) .saleDetailPage .tableWrap tbody:not(:has(> .manageRow))>tr:not(.emptyTableRow):nth-child(odd)>td{
-  background:#fafafb!important;
+  background:var(--paper,#e9eef4)!important;
 }
 .app:not(.dark) .saleDetailPage .tableWrap tbody:not(:has(> .manageRow))>tr:not(.emptyTableRow):nth-child(even)>td{
-  background:#d4d4d5!important;
+  background:#dbe3ed!important;
 }
 
 /* ---------- Dashboard charts ---------- */
