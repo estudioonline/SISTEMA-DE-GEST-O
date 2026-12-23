@@ -165,7 +165,7 @@ body table{
 .card,
 .panel,
 .modulePlaceholder{
-  background:rgba(255,255,255,.96);
+  background:var(--ui-glass,rgba(255,255,255,.96));
   border:1px solid var(--ds-border);
   border-radius:var(--ds-radius-lg);
   box-shadow:var(--ds-shadow-sm);
@@ -241,7 +241,7 @@ button,
 .iconBtn:hover,
 .ghost:hover{
   border-color:#d8d8d9;
-  background:#f5f5f6;
+  background:var(--ui-soft,#f5f5f6);
   color:var(--ds-blue-strong);
   box-shadow:0 5px 14px rgba(64,64,65,.10);
 }
@@ -280,14 +280,14 @@ button,
 }
 .rowMenuBtn{
   border:1px solid var(--ds-border);
-  background:#fff;
+  background:var(--ui-paper,#fff);
   color:var(--ds-muted);
   border-radius:9px;
 }
 .rowMenuBtn:hover{
   color:var(--ds-blue);
   border-color:#d8d8d9;
-  background:#f5f5f6;
+  background:var(--ui-soft,#f5f5f6);
 }
 
 /* ---------- Inputs / forms ---------- */
@@ -476,7 +476,7 @@ textarea::placeholder{
 }
 .payment-sem-cobranca,
 .readOnlyTag{
-  background:#f4f4f5!important;
+  background:var(--ui-soft,#f4f4f5)!important;
   color:#545455!important;
   border-color:#e8e8e9!important;
 }
@@ -502,17 +502,17 @@ textarea::placeholder{
 
 /* ---------- Sale detail: preserve prior requested split ---------- */
 .app:not(.dark) .saleDetailPage{
-  background:#fff!important;
+  background:var(--ui-paper,#fff)!important;
   border-color:var(--ds-border)!important;
 }
 .app:not(.dark) .saleDetailTopbar,
 .app:not(.dark) .saleDetailStatusBar,
 .app:not(.dark) .saleDetailSummaryGrid{
-  background:#fff!important;
+  background:var(--ui-paper,#fff)!important;
   border-color:var(--ds-border)!important;
 }
 .app:not(.dark) .saleDetailSummaryGrid>div{
-  background:#fafafb!important;
+  background:var(--ui-paper,#fafafb)!important;
   border-color:#e2e2e3!important;
 }
 .app:not(.dark) .saleDetailTabs{
@@ -572,7 +572,7 @@ textarea::placeholder{
   box-shadow:var(--ds-shadow-xs);
 }
 .actionPanel{
-  background:#fff!important;
+  background:var(--ui-paper,#fff)!important;
 }
 .manageRow td{
   background:transparent!important;
@@ -586,7 +586,7 @@ textarea::placeholder{
   transition:all var(--ds-transition);
 }
 .subTab.active{
-  background:#f5f5f6!important;
+  background:var(--ui-soft,#f5f5f6)!important;
   color:var(--ds-blue)!important;
   border-color:#d8d8d9!important;
   box-shadow:0 4px 12px rgba(64,64,65,.08);

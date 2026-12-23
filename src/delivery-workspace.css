@@ -4,15 +4,15 @@
 .deliveryWorkspaceHead h2{margin:5px 0 4px;font-size:24px;color:#181819}
 .deliveryWorkspaceHead p{margin:0;color:#737374;font-size:13px}
 .deliveryWorkspaceGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.deliveryWorkspaceCard{display:grid;grid-template-columns:46px minmax(0,1fr);gap:12px;align-items:center;text-align:left;padding:16px;border:1px solid #e3e3e4;border-radius:8px;background:#fff;color:#181819;cursor:pointer;box-shadow:0 5px 16px rgba(24,24,25,.035);transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
+.deliveryWorkspaceCard{display:grid;grid-template-columns:46px minmax(0,1fr);gap:12px;align-items:center;text-align:left;padding:16px;border:1px solid #e3e3e4;border-radius:8px;background:var(--ui-paper,#fff);color:#181819;cursor:pointer;box-shadow:0 5px 16px rgba(24,24,25,.035);transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
 .deliveryWorkspaceCard:hover{transform:translateY(-1px);border-color:#bfbfc0;box-shadow:0 10px 24px rgba(64,64,65,.08)}
-.deliveryWorkspaceIcon{width:42px;height:42px;border-radius:8px;display:grid;place-items:center;background:#f4f4f5;color:#404041}
+.deliveryWorkspaceIcon{width:42px;height:42px;border-radius:8px;display:grid;place-items:center;background:var(--ui-soft,#f4f4f5);color:#404041}
 .deliveryWorkspaceText{display:grid;gap:4px;min-width:0}
 .deliveryWorkspaceText strong{font-size:15px}
 .deliveryWorkspaceText small{font-size:12px;line-height:1.4;color:#737374}
-.deliveryWorkspaceNav{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border:1px solid #e3e3e4;border-radius:8px;background:#fff}
+.deliveryWorkspaceNav{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border:1px solid #e3e3e4;border-radius:8px;background:var(--ui-paper,#fff)}
 .deliveryWorkspaceNav nav{display:flex;gap:6px;overflow:auto;scrollbar-width:thin}
-.deliveryWorkspaceNav nav button,.deliveryWorkspaceBack,.deliveryWorkspaceClose{min-height:34px;border:1px solid #e3e3e4;border-radius:9px;background:#fff;color:#545455;font-weight:800;cursor:pointer;white-space:nowrap}
+.deliveryWorkspaceNav nav button,.deliveryWorkspaceBack,.deliveryWorkspaceClose{min-height:34px;border:1px solid #e3e3e4;border-radius:9px;background:var(--ui-paper,#fff);color:#545455;font-weight:800;cursor:pointer;white-space:nowrap}
 .deliveryWorkspaceNav nav button{padding:0 10px}
 .deliveryWorkspaceNav nav button.active{background:#404041;border-color:#404041;color:#fff}
 .deliveryWorkspaceBack{padding:0 11px}

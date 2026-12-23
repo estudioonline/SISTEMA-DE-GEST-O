@@ -34,7 +34,7 @@
 .launcherGrid{display:grid;grid-template-columns:repeat(6,minmax(110px,1fr));gap:24px 18px;align-items:start}
 .appsWorkspace .launcherApp{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;text-align:center;min-width:0;min-height:112px;padding:10px 8px 12px;border:0;border-radius:8px;background:transparent;color:var(--ds-text);box-shadow:none;cursor:pointer;transition:transform 150ms ease,background 150ms ease}
 .appsWorkspace .launcherApp:hover{transform:translateY(-2px);background:rgba(162,162,163,.10);box-shadow:none}
-.launcherIcon{display:grid;place-items:center;width:58px;height:58px;border-radius:8px;background:linear-gradient(145deg,color-mix(in srgb,var(--app-color,#404041) 86%,white 14%),var(--app-color,#404041));color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 7px 16px rgba(24,24,25,.12)}
+.launcherIcon{display:grid;place-items:center;width:58px;height:58px;border-radius:8px;background:linear-gradient(145deg,color-mix(in srgb,var(--app-color,#404041) 86%,var(--ui-paper,white) 14%),var(--app-color,#404041));color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 7px 16px rgba(24,24,25,.12)}
 .launcherApp strong{font-size:12px;line-height:1.25;margin:0;letter-spacing:-.01em;max-width:130px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .appColor-vendas{--app-color:#404041}.appColor-dashboard{--app-color:#474748}.appColor-clientes{--app-color:#424243}.appColor-fornecedores{--app-color:#946f54}.appColor-produtos{--app-color:#9c724a}.appColor-compras{--app-color:#6e6e6f}.appColor-comissoes{--app-color:#737374}.appColor-financeiro{--app-color:#427661}.appColor-entregas{--app-color:#408b84}.appColor-autorizacoes{--app-color:#474748}.appColor-relatorios{--app-color:#956175}.appColor-config{--app-color:#6f6f70}
 .launcherFootnote{display:flex;justify-content:center;align-items:center;gap:7px;color:var(--ds-muted);font-size:11px;margin:22px 0 0;line-height:1.6}
@@ -496,10 +496,10 @@
   background:
     radial-gradient(circle at 14% 0%,rgba(64,64,65,.10),transparent 28%),
     radial-gradient(circle at 86% 8%,rgba(64,64,65,.08),transparent 26%),
-    #f7f7f8;
+    var(--ui-soft,#f7f7f8);
 }
 .appsWorkspace.light.launcherWorkspace .workspaceBar{
-  background:rgba(255,255,255,.94);
+  background:var(--ui-glass,rgba(255,255,255,.94));
   color:#181819;
   border-bottom-color:#e3e3e4;
   box-shadow:0 10px 28px rgba(24,24,25,.08);
@@ -513,13 +513,13 @@
 .appsWorkspace.light.launcherWorkspace .workspaceAccountButton svg{color:#737374}
 .appsWorkspace.light.launcherWorkspace .workspaceIcon,
 .appsWorkspace.light.launcherWorkspace .workspaceHome{
-  background:#fff;
+  background:var(--ui-paper,#fff);
   color:#404041;
   border-color:#d4d4d5;
 }
 .appsWorkspace.light.launcherWorkspace .workspaceIcon:hover,
 .appsWorkspace.light.launcherWorkspace .workspaceHome:hover{
-  background:#f4f4f5;
+  background:var(--ui-soft,#f4f4f5);
   border-color:#bfbfc0;
 }
 .appsWorkspace.light.launcherWorkspace .main{
@@ -532,11 +532,11 @@
 }
 .appsWorkspace.light.launcherWorkspace .appLauncher{
   border-color:#e3e3e4;
-  background:rgba(255,255,255,.90);
+  background:var(--ui-glass,rgba(255,255,255,.90));
   box-shadow:0 20px 48px rgba(24,24,25,.10),inset 0 1px 0 rgba(255,255,255,.9);
 }
 .appsWorkspace.light.launcherWorkspace .launcherSearch{
-  background:#fff;
+  background:var(--ui-paper,#fff);
   border-color:#bfbfc0;
   color:#737374;
   box-shadow:0 6px 18px rgba(24,24,25,.07);
@@ -545,7 +545,7 @@
 .appsWorkspace.light.launcherWorkspace .launcherSearch input::placeholder{color:#a2a2a3}
 .appsWorkspace.light.launcherWorkspace .launcherApp{
   background:
-    linear-gradient(180deg,color-mix(in srgb,var(--app-color,#404041) 8%,#ffffff 92%),#ffffff);
+    linear-gradient(180deg,color-mix(in srgb,var(--app-color,#404041) 8%,var(--ui-paper,#ffffff) 92%),var(--ui-paper,#ffffff));
   color:#181819;
   border-color:color-mix(in srgb,var(--app-color,#404041) 36%,#d4d4d5 64%);
   box-shadow:
@@ -558,7 +558,7 @@
 }
 .appsWorkspace.light.launcherWorkspace .launcherApp:hover{
   background:
-    linear-gradient(180deg,color-mix(in srgb,var(--app-color,#404041) 12%,#ffffff 88%),#ffffff);
+    linear-gradient(180deg,color-mix(in srgb,var(--app-color,#404041) 12%,var(--ui-paper,#ffffff) 88%),var(--ui-paper,#ffffff));
   border-color:color-mix(in srgb,var(--app-color,#404041) 62%,#a2a2a3 38%);
   box-shadow:
     inset 0 0 30px color-mix(in srgb,var(--app-color,#404041) 7%,transparent),
@@ -576,12 +576,12 @@
 }
 .appsWorkspace.light.launcherWorkspace .launcherNotification{border-color:#fff}
 .appsWorkspace.light.launcherWorkspace .workspaceAccountDropdown{
-  background:#fff;
+  background:var(--ui-paper,#fff);
   border-color:#e3e3e4;
   box-shadow:0 16px 40px rgba(24,24,25,.14);
 }
 .appsWorkspace.light.launcherWorkspace .workspaceAccountDropdown button{color:#29292a}
-.appsWorkspace.light.launcherWorkspace .workspaceAccountDropdown button:hover{background:#f4f4f5}
+.appsWorkspace.light.launcherWorkspace .workspaceAccountDropdown button:hover{background:var(--ui-soft,#f4f4f5)}
 
 
 /* Documentos: pastas e subpastas editáveis */
@@ -645,7 +645,7 @@
 .documentsExpiryBadge.expiry-today,.documentsExpiryBadge.expiry-expired{background:rgba(179,90,91,.14);border-color:rgba(179,90,91,.28);color:#b35a5b}
 .documentsExpiryBadge.expiry-none{background:var(--ds-surface-soft);color:var(--ds-muted)}
 .documentsDialogHint{display:block;margin-top:2px;color:var(--ds-muted);font-size:10px;font-weight:500}
-.app.light .documentsExpiryAlert{background:#fafafb;border-color:#cd9f54;color:#72472e}
+.app.light .documentsExpiryAlert{background:var(--ui-paper,#fafafb);border-color:#cd9f54;color:#72472e}
 .app.light .documentsExpiryAlert span{color:#5e3b28}
 .app.light .documentsExpiryBadge.expiry-ok{background:#e6f6ec;border-color:#a6ddbb;color:#2e583f}
 .app.light .documentsExpiryBadge.expiry-warning{background:#f7f2dc;border-color:#e4cf8a;color:#72472e}
@@ -672,6 +672,6 @@ a.infraMonitorRow:hover{border-color:var(--ds-accent);text-decoration:none}
 .infraMonitorText small{font-size:9px;color:var(--ds-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .infraMonitorRow>b{font-size:9px;color:var(--ds-muted);font-weight:650;white-space:nowrap}
 .infraMonitorRow>svg{flex:0 0 auto;color:var(--ds-muted)}
-.app.light .infraMonitorRow{background:#fafafb}
+.app.light .infraMonitorRow{background:var(--ui-paper,#fafafb)}
 @media(max-width:900px){.infraMonitorColumns{grid-template-columns:1fr}}
 @media(max-width:520px){.infraMonitorRow{gap:7px;padding:9px}.infraMonitorRow>b{max-width:82px;overflow:hidden;text-overflow:ellipsis}}

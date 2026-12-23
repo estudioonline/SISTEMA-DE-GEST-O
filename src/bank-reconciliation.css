@@ -1,13 +1,13 @@
 /* Theme tokens are local to reconciliation; the workspace chooses light/dark. */
 .bankRecon {
-  --bg-primary:#f6f6f7; --card-bg:#FFFFFF; --bank-border:#e8e8e9;
+  --bg-primary:var(--ui-soft,#f6f6f7); --card-bg:var(--ui-paper,#FFFFFF); --bank-border:#e8e8e9;
   --bank-text:#29292a; --bank-muted:#737374; --bank-balance:#181819;
   --bank-positive:#418b5d; --bank-negative:#823031; --bank-primary:#404041;
   --bank-secondary:#e8e8e9; --bank-secondary-text:#545455;
   --bank-pending-bg:#f7eee2; --bank-pending-text:#914e33;
   --bank-clear-bg:#e6f6ec; --bank-clear-text:#366e4c;
-  --bank-line:#404041; --bank-drop-bg:#f5f5f6; --bank-drop-border:#404041;
-  --bank-soft:#fafafb; --bank-shadow:0 2px 8px rgba(0,0,0,.06);
+  --bank-line:#404041; --bank-drop-bg:var(--ui-soft,#f5f5f6); --bank-drop-border:#404041;
+  --bank-soft:var(--ui-paper,#fafafb); --bank-shadow:0 2px 8px rgba(0,0,0,.06);
   color-scheme:light;
   background:var(--bg-primary); color:var(--bank-text);
   border-radius:8px; padding:20px; min-width:0;
@@ -227,7 +227,7 @@
   padding:0 11px;
   border:1px solid #ecd1d2;
   border-radius:9px;
-  background:#f5f5f6;
+  background:var(--ui-soft,#f5f5f6);
   color:#823031;
   font-weight:800;
   font-size:11px;
@@ -254,7 +254,7 @@
   padding:11px;
   border:1px solid #e2e2e3;
   border-radius:11px;
-  background:#fafafb;
+  background:var(--ui-paper,#fafafb);
 }
 .bankRecon .bankReconcileBalance>div{
   display:grid;
@@ -276,7 +276,7 @@
   line-height:1.35;
 }
 .bankRecon .bankReconcileBalance.residual{
-  background:#fafafb;
+  background:var(--ui-paper,#fafafb);
   border-color:#efe3b4;
 }
 .bankRecon .bankReconcileBalance.residual .bankReconcileDifference strong,
@@ -284,7 +284,7 @@
   color:#8d5b35;
 }
 .bankRecon .bankReconcileBalance.excess{
-  background:#f5f5f6;
+  background:var(--ui-soft,#f5f5f6);
   border-color:#ecd1d2;
 }
 .bankRecon .bankReconcileBalance.excess .bankReconcileDifference strong,
@@ -292,7 +292,7 @@
   color:#823031;
 }
 .bankRecon .bankReconcileBalance.balanced{
-  background:#f7f7f8;
+  background:var(--ui-soft,#f7f7f8);
   border-color:#bfe7d6;
 }
 .bankRecon .bankReconcileBalance.balanced .bankReconcileDifference strong,
@@ -342,7 +342,7 @@
   padding:10px 12px;
   border:1px solid #a6ddbb;
   border-radius:10px;
-  background:#f8f8f9;
+  background:var(--ui-soft,#f8f8f9);
   color:#2e583f;
   font-size:11px;
   font-weight:700;
@@ -380,7 +380,7 @@
 
 /* ERP design-system alignment: Diários and Conciliação */
 .bankRecon {
-  --card-bg:var(--ds-surface,#fff);
+  --card-bg:var(--ds-surface,var(--ui-paper,#fff));
   --bank-border:var(--ds-border,#e8e8e9);
   --bank-text:var(--ds-text,#181819);
   --bank-muted:var(--ds-muted,#737374);
@@ -397,7 +397,7 @@
   --bank-line:var(--ds-blue,#404041);
   --bank-drop-bg:var(--ds-blue-soft,#e9e9ea);
   --bank-drop-border:var(--ds-blue,#404041);
-  --bank-soft:var(--ds-surface-soft,#f4f4f5);
+  --bank-soft:var(--ds-surface-soft,var(--ui-soft,#f4f4f5));
   --bank-shadow:var(--ds-shadow-sm,0 4px 14px rgba(24,24,25,.06));
   background:transparent;
   color:var(--ds-text,#181819);
@@ -488,7 +488,7 @@
 .bankRecon .bankReconcileBalance {
   border:1px solid var(--ds-border,#e8e8e9);
   border-radius:var(--ds-radius,12px);
-  background:var(--ds-surface-soft,#f4f4f5);
+  background:var(--ds-surface-soft,var(--ui-soft,#f4f4f5));
 }
 .bankRecon .bankReconcileBalance.residual {
   background:var(--ds-warning-bg,#f7f2dc);

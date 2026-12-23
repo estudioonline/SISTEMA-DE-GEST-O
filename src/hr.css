@@ -46,18 +46,18 @@
   .rhApp .rhLedger .rowActions .ghost{padding:0 7px}
 }
 
-.rhBulkBar{display:flex;align-items:end;gap:10px;flex-wrap:wrap;margin:0 0 12px;padding:10px 12px;border:1px solid #d8d8d9;border-radius:8px;background:#f5f5f6}
+.rhBulkBar{display:flex;align-items:end;gap:10px;flex-wrap:wrap;margin:0 0 12px;padding:10px 12px;border:1px solid #d8d8d9;border-radius:8px;background:var(--ui-soft,#f5f5f6)}
 .rhBulkBar>div{display:flex;flex-direction:column;gap:2px;margin-right:auto}
 .rhBulkBar>div span{font-size:12px;color:#737374}
 .rhBulkBar label{display:grid;gap:4px;font-size:12px;color:#545455}
-.rhBulkBar input[type="date"]{height:34px;border:1px solid #bfbfc0;border-radius:8px;padding:0 8px;background:#fff}
+.rhBulkBar input[type="date"]{height:34px;border:1px solid #bfbfc0;border-radius:8px;padding:0 8px;background:var(--ui-paper,#fff)}
 .rhBulkBar button{height:34px}
 .dark .rhBulkBar{background:#1a1a1b;border-color:#2d2d2e}
 .dark .rhBulkBar>div span,.dark .rhBulkBar label{color:#b4b4b5}
 .dark .rhBulkBar input[type="date"]{background:#171718;color:#f3f3f4;border-color:#323233}
 .rhSelectCol{width:38px!important;text-align:center!important;padding-left:6px!important;padding-right:6px!important}
 .rhSelectCol input{width:16px;height:16px}
-.rhSelectedRow td{background:#f5f5f6!important}
+.rhSelectedRow td{background:var(--ui-soft,#f5f5f6)!important}
 .dark .rhSelectedRow td{background:#232324!important}
 .rhRowActions{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:6px!important;flex-wrap:nowrap!important}
 .rhActionBtn{min-width:0!important;height:30px!important;padding:0 8px!important;white-space:nowrap!important}
@@ -122,9 +122,9 @@
 
 .rhidAttendance{display:grid;gap:14px}
 .rhidHead{margin-bottom:0}
-.rhidConnection{display:inline-flex;align-items:center;gap:7px;padding:7px 10px;border-radius:999px;font-size:12px;font-weight:800;border:1px solid #d4d4d5;background:#fff}
-.rhidConnection.ok{color:#2a6757;border-color:#a6ddbb;background:#f8f8f9}
-.rhidConnection.off{color:#8d5b35;border-color:#e4cf8a;background:#fafafb}
+.rhidConnection{display:inline-flex;align-items:center;gap:7px;padding:7px 10px;border-radius:999px;font-size:12px;font-weight:800;border:1px solid #d4d4d5;background:var(--ui-paper,#fff)}
+.rhidConnection.ok{color:#2a6757;border-color:#a6ddbb;background:var(--ui-soft,#f8f8f9)}
+.rhidConnection.off{color:#8d5b35;border-color:#e4cf8a;background:var(--ui-paper,#fafafb)}
 .dark .rhidConnection{background:#181819;border-color:#404041}
 .dark .rhidConnection.ok{color:#95d4bc;border-color:#2e583f;background:#1e1e1f}
 .dark .rhidConnection.off{color:#e4cf8a;border-color:#6d5030;background:#241d14}
@@ -133,7 +133,7 @@
 .dark .rhidSetupNotice span{color:#a2a2a3}
 .rhidControls{display:grid;grid-template-columns:minmax(230px,1.5fr) 160px 160px auto auto;gap:10px;align-items:end}
 .rhidControls label{display:grid;gap:5px}
-.rhidControls input,.rhidControls select{height:40px;border:1px solid #dededf;border-radius:10px;padding:0 10px;background:#fff;color:#202021}
+.rhidControls input,.rhidControls select{height:40px;border:1px solid #dededf;border-radius:10px;padding:0 10px;background:var(--ui-paper,#fff);color:#202021}
 .dark .rhidControls input,.dark .rhidControls select{background:#171718;border-color:#404041;color:#f3f3f4}
 .rhidLinkPanel{display:grid;gap:12px}
 .rhidLinkPanel>div:first-child{display:flex;flex-direction:column;gap:3px}
@@ -141,7 +141,7 @@
 .rhidLinkActions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .rhidLinkActions .tableSearch{min-width:260px}
 .rhidAttendanceTable .panelHead{margin-bottom:10px}
-.rhidRaw{margin:0;max-height:420px;overflow:auto;white-space:pre-wrap;font-size:12px;background:#fafafb;border:1px solid #e8e8e9;border-radius:10px;padding:12px}
+.rhidRaw{margin:0;max-height:420px;overflow:auto;white-space:pre-wrap;font-size:12px;background:var(--ui-paper,#fafafb);border:1px solid #e8e8e9;border-radius:10px;padding:12px}
 .dark .rhidRaw{background:#181819;border-color:#404041;color:#e8e8e9}
 @media(max-width:980px){.rhidControls{grid-template-columns:1fr 1fr}.rhidControls button{width:100%}}
 @media(max-width:640px){.rhidControls{grid-template-columns:1fr}.rhidLinkActions{display:grid}.rhidLinkActions .tableSearch{min-width:0}}
@@ -155,7 +155,7 @@
 .rhBenefitModal,.rhPointModal{width:min(900px,100%)}
 .rhPointHeader{display:grid;grid-template-columns:minmax(260px,1.5fr) repeat(2,minmax(180px,.8fr));gap:14px;align-items:end}
 .rhPointHeader label{display:grid;gap:5px}
-.rhPointHeader select{height:40px;border:1px solid #dededf;border-radius:10px;padding:0 10px;background:#fff;color:#202021}
+.rhPointHeader select{height:40px;border:1px solid #dededf;border-radius:10px;padding:0 10px;background:var(--ui-paper,#fff);color:#202021}
 .rhPointHeader>div{display:grid;gap:3px}
 .rhPointHeader>div span{font-size:12px;color:#737374}
 .rhPointHeader>div strong{font-size:18px}
@@ -198,7 +198,7 @@
 .rhSaturdaySchedule{display:grid;gap:14px}
 .rhSaturdayToolbar{display:grid;grid-template-columns:repeat(3,minmax(150px,.7fr)) minmax(240px,1.4fr) auto;gap:12px;align-items:end}
 .rhSaturdayToolbar label{display:grid;gap:5px}
-.rhSaturdayToolbar input,.rhSaturdayToolbar select{height:40px;border:1px solid #dededf;border-radius:10px;padding:0 10px;background:#fff;color:#202021}
+.rhSaturdayToolbar input,.rhSaturdayToolbar select{height:40px;border:1px solid #dededf;border-radius:10px;padding:0 10px;background:var(--ui-paper,#fff);color:#202021}
 .rhSaturdayNote{min-width:240px}
 .rhSaturdayTable{min-width:850px}
 .rhSaturdayTable th,.rhSaturdayTable td{padding:10px 12px;vertical-align:middle}

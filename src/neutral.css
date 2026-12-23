@@ -247,3 +247,22 @@ body:has(#root .app.light) .sgPromptOverlay {
   --ds-bg:#dfe6ee;
   --ds-border:#bcc8d6;
 }
+
+/* Screen-only palette also covers menus and dialogs mounted outside #root. */
+@media screen {
+  body:has(#root .app.light) {
+    --ui-paper:#e9eef4;
+    --ui-soft:#dfe7f0;
+    --ui-glass:rgba(233,238,244,.94);
+    --ds-surface:var(--ui-paper);
+    --ds-surface-soft:var(--ui-soft);
+    --ds-bg:#d9e0e9;
+  }
+  #root:has(> .app.light) {background-color:#d9e0e9}
+  #root .app.light :is(.iconBtn,.rowMenuBtn,.searchableSelectSearch,.dashboardIntroBadge) {
+    background-color:var(--ui-paper);
+  }
+  #root .app.light :is(.iconBtn,.rowMenuBtn):hover {
+    background-color:var(--accent-soft);
+  }
+}
